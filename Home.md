@@ -1,12 +1,12 @@
-# 세미나실 예약 Project - Toy Project
+# Seminar Room Reservation Project - Toy Project
 
-## Modules
+## Module
 * Core
 * Member Service
 * Reservation Service
 * Front-end
 
-## 담당자
+## Assignee
 * Core - CyanRYi, HansKei
 * Member Service - BaeCheolHan, chul090
 * Reservation Service - HansKei, virustaruin
