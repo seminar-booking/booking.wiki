@@ -4,7 +4,12 @@
 * Core
 * Member Service
 * Reservation Service
+* Front-end
 
 ## 담당자
-* Core - @Cyan Raphael Yi, @HansKei
-* Member Service - 
+* Core - CyanRYi, HansKei
+* Member Service - BaeCheolHan, chul090
+* Reservation Service - HansKei, virustaruin
+* Front-end - swdlogan
+
+* Manage - CyanRYi(Total, Core, Member, Front), HansKei(Reservation)
